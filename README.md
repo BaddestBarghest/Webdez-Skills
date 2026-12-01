@@ -2,11 +2,10 @@
 
 My personally tailored set of AI skills for front end design.
 
-These are skills for an AI coding agent. Left alone, AI tools design the same landing page over and over, with purple gradients, emoji feature cards and headlines like "Elevate your workflow". These skills know those habits and steer around them.
-
+These are skills for an AI coding agent.
 Each skill does one job. The bigger ones (masters) call the smaller ones (modules) in order, and they all write to one shared file, `design-brief.md`, so the decisions stay in one place.
 
-They only cover design. Building the actual site is a separate project, so the output here is a brief, a handoff spec and design tokens that you give to whatever builds it.
+They only cover design. Building the actual site is up to you.
 
 ## Commands
 
