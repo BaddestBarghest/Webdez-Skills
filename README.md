@@ -37,19 +37,3 @@ You can call these on their own too, for example `/color-system` if you only nee
 | `/component-craft` | Buttons, inputs, cards, header and footer, with every state written down. |
 | `/design-quality-gates` | Checks a design or its code for AI tells, accessibility, performance and hierarchy. Includes a small lint script. |
 
-## How to use it
-
-1. Copy the folders in `skills/` to where your agent looks for skills. For Claude Code that's `~/.claude/skills/` (for all projects) or `.claude/skills/` inside one project.
-2. Start a design with `/web-design` and tell it about the client: what they do, who it's for, anything you already know you like or hate.
-3. Look at the mockup it renders and tell it what's off. That runs `/design-revise`.
-4. When you're happy, run `/design-export` and hand the `handoff/` folder to whoever builds the site.
-
-Already have a site that looks templated? Start with `/de-slop` instead of step 2.
-
-## What you end up with
-
-- `design-brief.md`: every decision and the reason for it
-- `design-log.md`: one line per project, so the next design doesn't reuse the same font, colour or layout
-- `handoff/design-handoff.md` and `handoff/design.tokens.json`: what the builder needs
-
-The mockup is only for checking the design. It never goes into the handoff.
