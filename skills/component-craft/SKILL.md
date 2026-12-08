@@ -33,6 +33,12 @@ Append or replace the `## Components` section of `design-brief.md`: the radius s
 
    Data views always need empty (explain what goes here and offer the first action), loading and error states.
 5. **Signifiers.** Every interactive element must look interactive without hovering (touch devices have no hover). An unusual interaction must be understandable within two seconds without instructions.
+   - Show state and affordance instead of explaining them: a fade, highlight, filled icon or disabled look beats a sentence describing it.
+   - Editable text gets a dashed underline and a pencil; an editable picture gets a camera badge; both get a hover color. NEVER a "Click to edit" label.
+   - After cutting helper text, check the user can still tell what's editable or clickable. If not, add a visual cue, not the text back.
+   - An action that lives in a footer bar on its own moves to an icon in the corner (envelope, bookmark, ⋯) with an accessible label. One primary action per item, the rest behind ⋯.
+   - Don't build a mini version of another page inside a component (an inline message form in a card); link to the page that owns the job.
+   - Open an editor directly with the first field focused. NEVER an intro screen ("Who are they?") in front of it.
 6. **Hierarchy.** One primary action per view. Secondary, ghost and text-link styles for the rest. NEVER make every button primary. NEVER two equal-weight CTAs side by side. If the hero holds the primary action, the header's copy of it is styled secondary, so the first screen has one primary.
 7. **Focus.** Visible `:focus-visible` on everything interactive, at least 2px, in a color that passes 3:1 against its surroundings, never hidden by sticky headers.
 
@@ -45,7 +51,7 @@ Append or replace the `## Components` section of `design-brief.md`: the radius s
 10. **Microinteractions.** Spec each as trigger (user or system), rules (what happens), feedback (what the user sees, hears or feels, within 100ms), and loops and modes (behaviour over time and changed conditions). Ask: will this still feel good the thousandth time?
 11. **Overlays.** Prefer inline expansion, drawers or page transitions over modals. Destructive actions get undo (better) or confirmation.
 12. **Disabled buttons** explain why (tooltip or helper text).
-13. **Content rules.** Character limits, truncation, long names, missing images, zero and huge numbers.
+13. **Content rules.** Character limits, truncation, long names, missing images, zero and huge numbers. Empty optional fields and tabs are hidden, not shown as "Nothing here yet"; empty dropdowns look empty, not "Unknown".
 14. **Accessibility.** Semantic HTML first (button, a, input, label, headings, landmarks); ARIA only for gaps; full keyboard path; a non-drag alternative for any drag interaction.
 
 ## Rules
@@ -59,3 +65,5 @@ Append or replace the `## Components` section of `design-brief.md`: the radius s
 - Is every cell of every state matrix filled?
 - Do nested corners look concentric?
 - Is there exactly one primary action per view?
+- With every hint and label covered, can you still tell what's editable and clickable?
+- Does a strip, footer or header hold only one small thing? Fold it into what's already there.

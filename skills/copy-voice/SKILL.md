@@ -38,6 +38,7 @@ Delete on sight:
 - **Title restated.** Feature or card text that repeats its title in longer words ("Smart reminders: get reminded smartly").
 - **Reassurance padding.** "No credit card required. Cancel anytime. Setup in minutes." as a triad under every button. Keep it once, where commitment happens, and only if true.
 - **Explaining the obvious.** Microcopy that describes what the UI already shows ("Click the button below to get started").
+- **Helper and hint lines.** Intro text, hint text, "Optional" tags, bylines ("Designed by X", "Your character" on the owner's own page) and headings that restate what sits below them. Only required fields get marked, and often only the one that is.
 - **Filler social proof.** Logo walls without permission, "Trusted by thousands", invented quotes and stats.
 - **Mission fog.** "We believe…", "Our mission is to…", "At [brand], we…" paragraphs with no fact in them.
 
@@ -52,6 +53,27 @@ Word budgets (hard maximums, not targets):
 | Card or feature body | 30 words |
 | Button | 5 words |
 | Section intro paragraph | Usually none. Max 40 words if it carries a fact |
+
+## Show, don't tell (interface text)
+
+In app screens, editors and profiles, text that explains the interface is a sign the design isn't showing enough. For every piece of non-content text, ask whether it explains something the design could show. If yes, replace it with the visual cue (owned by `component-craft`), or cut it.
+
+| Telling (cut it) | Showing (do this) |
+|---|---|
+| "Scroll for more" on a scroll box | Content cut mid-line plus a bottom fade that disappears at the end |
+| "Newest first" under a list | The order is visible in the timestamps |
+| "How it looks on the board" heading over a preview | The preview itself, in place |
+| Labelled chips: GENDER Woman · SPECIES Human | One plain line: Woman · Human · 30s (labels kept for screen readers only) |
+| "Optional" tag on a tab or field | Nothing; mark only what is required |
+| Eyebrow + explaining subtitle over a page title | The title alone |
+| "Designed by X" on the owner's own page | The Edit button already shows it's theirs |
+| "Unknown" pre-filled in every empty dropdown | An empty-looking field (muted dash or placeholder) |
+| "Nothing written here yet" on empty profile fields and tabs | Hide them; drop the tab row if only one tab has content |
+| "Click to edit" next to a name or picture | An editability cue on the element itself (see `component-craft`) |
+
+- Fill and progress counts ("24/33", fill bars) make optional content look unfinished. Use them only when completion matters.
+- Empty states may use one short sentence; everything else earns its text.
+- A visually removed label stays as an `aria-label`, `title` or visually hidden text, never nothing.
 
 A page with fewer, fuller sections beats a page with many thin ones. If a section only exists to have a section there, cut it.
 
@@ -83,6 +105,7 @@ Also banned: round invented statistics ("10x faster", "99% satisfaction"), inven
 - MUST write real copy before layout is finalised; layouts built around lorem ipsum break when real copy arrives.
 - NEVER add text to fill space. An empty-looking area is a layout problem (layout-composition), not a copy problem.
 - NEVER invent facts, statistics, quotes or customer names. Leave a visible slot instead, such as `[CLIENT: average delivery time]`.
+- NEVER fill a gap with invented content, labels, hint text or padding. If you don't know what goes there, ask.
 - MUST keep copy consistent with the visual tone; visual and interaction design carry tone too.
 
 ## Self-check
@@ -91,4 +114,6 @@ Also banned: round invented statistics ("10x faster", "99% satisfaction"), inven
 - Does scanning the headings alone tell the story?
 - Did the lint find zero banned words, phrases and structures?
 - Did every sentence survive the delete test, and every slot stay under its word budget?
+- Cover all helper text with your hand: is the screen still usable? If yes, the text was telling; cut it.
+- Count every non-content word left on the screen. Could any go?
 - Read the page aloud: does any line sound like it could be on any other site? Rewrite or delete it.

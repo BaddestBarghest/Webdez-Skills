@@ -18,7 +18,7 @@ Any of: screenshots (1440px and 390px wide if possible), a URL, source code, an 
    - Five or fewer tells and a clear concept: repair in place (step 5).
    - More tells, or no idea anyone could name in one sentence: run `art-direction` first to set a concept, keeping the items from step 3, then repair.
 5. **Repair through owners.** Group the findings by owning module. Run each owning module only for its findings, in pipeline order: art-direction, then color, typography, imagery, copy, then UX and layout, then components and motion. Each module writes its section of the brief as "Revised".
-6. **Subtract.** Make one pass that only removes: decorative gradients, glows and blobs with no job, extra cards, duplicate CTAs, icon rows that repeat the headline, entrance animations on every block, filler words. When in doubt, delete it and see whether the page gets worse.
+6. **Subtract.** Make one pass that only removes: decorative gradients, glows and blobs with no job, extra cards, duplicate CTAs, icon rows that repeat the headline, entrance animations on every block, filler words, helper and hint text the design could show instead. When in doubt, delete it and see whether the page gets worse.
 7. **Re-check.** Run `design-quality-gates` again. Fix any new failure through its owner. Stop after two loops and report what is still open.
 
 ## Rules

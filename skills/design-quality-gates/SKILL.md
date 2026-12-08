@@ -39,6 +39,8 @@ Count the tells present. 3 or more fails the design.
 | Sleek but boring: one pale background, sparse sections, no fields | layout-composition, color-system |
 | Default header: wordmark plus links in the body face, nothing from the kit | component-craft |
 | Useless text: echo headline/subhead, section announcers, recap CTA box, card text restating its title, slots over word budget | copy-voice |
+| Telling text: helper or hint lines, "Optional" tags, eyebrow + subtitle over a title, bylines on the owner's own page, "Unknown" defaults, fill counts on optional content | copy-voice |
+| "Click to edit" or other instructions where a visual cue belongs; editable items with no cue | component-craft |
 | AI vocabulary or stock phrases (delve, testament, seamless, "Whether you're…", "Not just X, it's Y") | copy-voice |
 
 ## Gate 2: Code lint (when code is available)
@@ -93,6 +95,7 @@ If there are no screenshots and no running site, render a throwaway mockup first
 - **Grayscale:** hierarchy still clear without color.
 - **Squint:** blurred, exactly one element per screen dominates.
 - **Swap:** with a competitor's logo, does the page still work? If yes, art direction failed.
+- **Hand:** cover all helper text. If the screen is still usable, that text was telling; cut it. Then check editable and clickable items still show it. Owner: copy-voice and component-craft.
 - **Five-second:** from the first screen alone, can you say what it is, who it's for and what to do next?
 - **Mobile:** designed, not stacked.
 - **Boring:** shrink the full-page screenshot to 300px wide. Fail if any of these hold: the whole page sits on one background value; no section uses a full-bleed color or image field; two open sections sit next to each other; more than half of the first screen is empty. The squint test rewards one dominant element, which an empty page passes too, so always run this test with it. Owner: layout-composition and color-system.

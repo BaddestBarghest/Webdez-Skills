@@ -38,10 +38,11 @@ When asked to "revise the page" or "apply everything", audit area by area agains
 
 ## Rules
 - NEVER answer "it's boring" by adding effects. Look for missing value contrast, missing fields, sparse sections and an unused signature first.
+- Make the change that was asked for. NEVER stretch an ask into a redesign; ask before big changes.
 - NEVER change what the person praised. If a fix would touch it, say so first.
 - One cause per fix. If a single comment has two causes, fix and report them separately.
 - Each fix MUST be visible in a re-rendered screenshot before you report it.
 - If the feedback is a taste call with two valid readings, pick the one that fits the concept sentence, do it, and say which reading you chose.
 
 ## Report
-Lead with the result and a screenshot. Then, per fix: what was wrong, why (the cause), what changed, and the skill rule added. Keep it to what the person needs: no replay of the steps.
+Lead with the result and a screenshot. Then, per fix: what was wrong, why (the cause), what changed, and the skill rule added. Keep it to what the person needs: no replay of the steps. Lead with what changed, in a few short lines. No essays.
