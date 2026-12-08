@@ -35,5 +35,6 @@ You can call these on their own too, for example `/color-system` if you only nee
 | `/imagery-texture` | Photo and illustration specs, icons, texture, diagrams with callouts. |
 | `/motion-choreography` | Easing, timing, scroll effects and reduced motion. |
 | `/component-craft` | Buttons, inputs, cards, header and footer, with every state written down. |
+| `/show-dont-tell-ui` | Lets a screen show its state and actions instead of explaining them with labels, hints or extra chrome. Cuts non-content words. |
 | `/design-quality-gates` | Checks a design or its code for AI tells, accessibility, performance and hierarchy. Includes a small lint script. |
 
