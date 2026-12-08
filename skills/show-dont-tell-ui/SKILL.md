@@ -1,6 +1,6 @@
 ---
 name: show-dont-tell-ui
-description: Use when designing or revising any UI screen, component or prototype: let the interface show its state and affordances instead of explaining them with labels, hints or extra chrome.
+description: "Use when designing or revising any UI screen, component or prototype: let the interface show its state and affordances instead of explaining them with labels, hints or extra chrome."
 ---
 
 # Show, don't tell (UI)
